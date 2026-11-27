@@ -41,7 +41,7 @@ A TurtleBot3 Burger maps a simulated warehouse with Cartographer SLAM, localizes
 ## Architecture
 
 ```mermaid
-flowchart LR
+flowchart TB
     subgraph SIM[Gazebo Harmonic]
         W[Warehouse world<br/>walls, 8 shelves, pallets]
         R[TurtleBot3 Burger SDF<br/>LDS lidar, IMU, diff drive]
