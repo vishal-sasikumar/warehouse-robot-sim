@@ -4,7 +4,11 @@ A TurtleBot3 Burger maps a simulated warehouse with Cartographer SLAM, localizes
 
 **Stack:** ROS 2 Jazzy · Gazebo Harmonic · Cartographer · Nav2 (AMCL, Regulated Pure Pursuit) · robot_localization (EKF) · Python (`nav2_simple_commander`) · Ubuntu 24.04 on WSL2
 
-![Demo](docs/demo.gif)
+<p align="center">
+  <img src="docs/demo.gif" width="560" alt="Autonomous shelf mission demo">
+  <br>
+  <em>Autonomous 5-shelf mission in RViz (4× speed): the robot localizes on the SLAM map, plans around the shelves, and visits A1 → A2 → C2 → C1 → Home.</em>
+</p>
 
 ---
 
